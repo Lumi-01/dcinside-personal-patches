@@ -1,3 +1,9 @@
+## [1.2.13](https://github.com/Lumi-01/dcinside-personal-patches/compare/v1.2.12...v1.2.13) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* preserve comment model in author info hook ([55d1b42](https://github.com/Lumi-01/dcinside-personal-patches/commit/55d1b42259c6ea8df5e5616e1a83c3333c6ac498))
+
 ## [1.2.12](https://github.com/Lumi-01/dcinside-personal-patches/compare/v1.2.11...v1.2.12) (2026-11-30)
 
 ### 🐛 Bug Fixes
