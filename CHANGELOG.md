@@ -1,3 +1,9 @@
+## [1.2.12](https://github.com/Lumi-01/dcinside-personal-patches/compare/v1.2.11...v1.2.12) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* skip disabled gallery quick ad initialization ([82d6f62](https://github.com/Lumi-01/dcinside-personal-patches/commit/82d6f62bbee912551cc8ce85a726dcb6f9dbb874))
+
 ## [1.2.11](https://github.com/Lumi-01/dcinside-personal-patches/compare/v1.2.10...v1.2.11) (2026-11-30)
 
 ### 🐛 Bug Fixes
