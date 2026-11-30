@@ -1,3 +1,9 @@
+## [1.2.10](https://github.com/Lumi-01/dcinside-personal-patches/compare/v1.2.9...v1.2.10) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* recognize the repackaged 5.3.27 remote-config class for optional feature patches
+
 ## [1.2.9](https://github.com/Lumi-01/dcinside-personal-patches/compare/v1.2.8...v1.2.9) (2026-11-26)
 
 ### 🐛 Bug Fixes
