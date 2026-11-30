@@ -1,3 +1,9 @@
+## [1.2.11](https://github.com/Lumi-01/dcinside-personal-patches/compare/v1.2.10...v1.2.11) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* keep the Page N gallery-list hook opt-in while 5.3.27 runtime behavior is verified
+
 ## [1.2.10](https://github.com/Lumi-01/dcinside-personal-patches/compare/v1.2.9...v1.2.10) (2026-11-30)
 
 ### 🐛 Bug Fixes
